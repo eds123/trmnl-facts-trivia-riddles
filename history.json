@@ -3871,6 +3871,33 @@
     "question": "Which song on Daft Punk's \"Random Access Memories\" features Pharrell Williams?",
     "source": "Open Trivia DB"
    }
+  },
+  "2027-01-13": {
+   "fact": {
+    "id": "fact-6c8a6e83a5c7",
+    "kind": "simple",
+    "text": "The human heart beats about 100,000 times per day.",
+    "title": "",
+    "url": "https://huggingface.co/datasets/ProCreations/simple-facts"
+   },
+   "riddle": {
+    "answer": "Towel",
+    "id": "crawsome-ff2a588cff",
+    "license": "Unlicense",
+    "question": "What gets wetter as it dries?",
+    "source": "crawsome/riddles",
+    "source_url": "https://github.com/crawsome/riddles"
+   },
+   "trivia": {
+    "answer": "True",
+    "category": "Film",
+    "choices": [],
+    "difficulty": "easy",
+    "id": "otdb-b3f2d49c13f3",
+    "license": "CC BY-SA 4.0",
+    "question": "True or false: The movie \"The Nightmare before Christmas\" was all done with physical objects.",
+    "source": "Open Trivia DB"
+   }
   }
  },
  "version": 1
