@@ -3898,6 +3898,38 @@
     "question": "True or false: The movie \"The Nightmare before Christmas\" was all done with physical objects.",
     "source": "Open Trivia DB"
    }
+  },
+  "2027-01-14": {
+   "fact": {
+    "id": "fact-929130801126",
+    "kind": "simple",
+    "text": "The longest hiccuping fit lasted 68 years.",
+    "title": "",
+    "url": "https://huggingface.co/datasets/ProCreations/simple-facts"
+   },
+   "riddle": {
+    "answer": "Thimble",
+    "id": "crawsome-b1d48c0435",
+    "license": "Unlicense",
+    "question": "An open ended barrel, it is shaped like a hive. It is filled with the flesh, and the flesh is alive.",
+    "source": "crawsome/riddles",
+    "source_url": "https://github.com/crawsome/riddles"
+   },
+   "trivia": {
+    "answer": "1F",
+    "category": "Mathematics",
+    "choices": [
+     "1F",
+     "3D",
+     "2E",
+     "1B"
+    ],
+    "difficulty": "hard",
+    "id": "otdb-47d3625912b3",
+    "license": "CC BY-SA 4.0",
+    "question": "The decimal number 31 in hexadecimal would be what?",
+    "source": "Open Trivia DB"
+   }
   }
  },
  "version": 1
