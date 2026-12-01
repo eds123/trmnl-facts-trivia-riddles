@@ -3930,6 +3930,33 @@
     "question": "The decimal number 31 in hexadecimal would be what?",
     "source": "Open Trivia DB"
    }
+  },
+  "2027-01-15": {
+   "fact": {
+    "id": "fact-21d28485dbe9",
+    "kind": "simple",
+    "text": "Indonesia consists only of islands - 13,667 total.",
+    "title": "",
+    "url": "https://huggingface.co/datasets/ProCreations/simple-facts"
+   },
+   "riddle": {
+    "answer": "Flower",
+    "id": "crawsome-dcd585dd47",
+    "license": "Unlicense",
+    "question": "A thousand colored folds stretch toward the sky. Atop a tender strand, rising from the land, until killed by maiden's hand. Perhaps a token of love, perhaps to say goodbye.",
+    "source": "crawsome/riddles",
+    "source_url": "https://github.com/crawsome/riddles"
+   },
+   "trivia": {
+    "answer": "True",
+    "category": "Animals",
+    "choices": [],
+    "difficulty": "medium",
+    "id": "otdb-af66961d1440",
+    "license": "CC BY-SA 4.0",
+    "question": "True or false: The echidna is a monotreme.",
+    "source": "Open Trivia DB"
+   }
   }
  },
  "version": 1
