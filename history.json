@@ -3957,6 +3957,73 @@
     "question": "True or false: The echidna is a monotreme.",
     "source": "Open Trivia DB"
    }
+  },
+  "2027-01-16": {
+   "fact": {
+    "id": "fact-45737137c611",
+    "kind": "simple",
+    "text": "Cranberries bounce when they're ripe.",
+    "title": "",
+    "url": "https://huggingface.co/datasets/ProCreations/simple-facts"
+   },
+   "riddle": {
+    "answer": "Wheel",
+    "id": "crawsome-a58e0f7f64",
+    "license": "Unlicense",
+    "question": "I go around in circles, but always straight ahead. Never complain, no matter where I am led.",
+    "source": "crawsome/riddles",
+    "source_url": "https://github.com/crawsome/riddles"
+   },
+   "trivia": {
+    "answer": "Malus pumila",
+    "category": "Science & nature",
+    "choices": [
+     "Malus pumila",
+     "Malus americana",
+     "Pomus domestica",
+     "Appelus delectica"
+    ],
+    "difficulty": "medium",
+    "id": "otdb-c07e3c68f206",
+    "license": "CC BY-SA 4.0",
+    "question": "What is the Linnean name of the domestic apple tree?",
+    "source": "Open Trivia DB"
+   }
+  },
+  "2027-01-17": {
+   "fact": {
+    "id": "wiki-1c16498ab625",
+    "kind": "on_this_day",
+    "license": "CC BY-SA 4.0",
+    "source": "Wikipedia",
+    "text": "In 1998, the Drudge Report became the first news source to break the Clinton–Lewinsky scandal to the public.",
+    "title": "Drudge Report",
+    "url": "https://en.wikipedia.org/wiki/Drudge_Report",
+    "year": 1998
+   },
+   "riddle": {
+    "answer": "Needle",
+    "id": "crawsome-5a6fb334f1",
+    "license": "Unlicense",
+    "question": "What is long and slim, works in light. Has but one eye, and an awful bite?",
+    "source": "crawsome/riddles",
+    "source_url": "https://github.com/crawsome/riddles"
+   },
+   "trivia": {
+    "answer": "Dhampir",
+    "category": "Japanese anime & manga",
+    "choices": [
+     "Dhampir",
+     "Flügel",
+     "Imanity",
+     "Seiren"
+    ],
+    "difficulty": "medium",
+    "id": "otdb-680a02b45043",
+    "license": "CC BY-SA 4.0",
+    "question": "The character Plum from \"No Game No Life\" is of what race?",
+    "source": "Open Trivia DB"
+   }
   }
  },
  "version": 1
