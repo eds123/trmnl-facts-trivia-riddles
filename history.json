@@ -4024,6 +4024,38 @@
     "question": "The character Plum from \"No Game No Life\" is of what race?",
     "source": "Open Trivia DB"
    }
+  },
+  "2027-01-18": {
+   "fact": {
+    "id": "fact-a4d7d95336fa",
+    "kind": "simple",
+    "text": "The human tibia is the larger bone in the lower leg.",
+    "title": "",
+    "url": "https://huggingface.co/datasets/ProCreations/simple-facts"
+   },
+   "riddle": {
+    "answer": "Birthday",
+    "id": "crawsome-7b9790f4b9",
+    "license": "Unlicense",
+    "question": "You get many of me, but never enough. After the last one, your life soon will snuff. You may have one of me but one day a year, When the last one is gone, your life disappears.",
+    "source": "crawsome/riddles",
+    "source_url": "https://github.com/crawsome/riddles"
+   },
+   "trivia": {
+    "answer": "March 26, 1995",
+    "category": "Music",
+    "choices": [
+     "March 26, 1995",
+     "July 11, 1992",
+     "February 14, 1993",
+     "October 21, 1994"
+    ],
+    "difficulty": "hard",
+    "id": "otdb-77b79d12026c",
+    "license": "CC BY-SA 4.0",
+    "question": "When did the rapper Eazy-E die?",
+    "source": "Open Trivia DB"
+   }
   }
  },
  "version": 1
