@@ -4056,6 +4056,38 @@
     "question": "When did the rapper Eazy-E die?",
     "source": "Open Trivia DB"
    }
+  },
+  "2027-01-19": {
+   "fact": {
+    "id": "fact-50b70536e357",
+    "kind": "simple",
+    "text": "The world wastes about 1 billion metric tons of food each year.",
+    "title": "",
+    "url": "https://huggingface.co/datasets/ProCreations/simple-facts"
+   },
+   "riddle": {
+    "answer": "Tie",
+    "id": "crawsome-e22a5d385c",
+    "license": "Unlicense",
+    "question": "There are two meanings to me. With one I may need to be broken, with the other I hold on. My favorite characteristic is my charming dimple.",
+    "source": "crawsome/riddles",
+    "source_url": "https://github.com/crawsome/riddles"
+   },
+   "trivia": {
+    "answer": "Hydrogen",
+    "category": "Science & nature",
+    "choices": [
+     "Hydrogen",
+     "Helium",
+     "Lithium",
+     "Oxygen"
+    ],
+    "difficulty": "easy",
+    "id": "otdb-6b7d00d4b7d5",
+    "license": "CC BY-SA 4.0",
+    "question": "Which is the most abundant element in the universe?",
+    "source": "Open Trivia DB"
+   }
   }
  },
  "version": 1
