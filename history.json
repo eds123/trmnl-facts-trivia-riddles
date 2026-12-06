@@ -4088,6 +4088,38 @@
     "question": "Which is the most abundant element in the universe?",
     "source": "Open Trivia DB"
    }
+  },
+  "2027-01-20": {
+   "fact": {
+    "id": "fact-d775e5430fa9",
+    "kind": "simple",
+    "text": "The longest place name has 85 letters and is in New Zealand.",
+    "title": "",
+    "url": "https://huggingface.co/datasets/ProCreations/simple-facts"
+   },
+   "riddle": {
+    "answer": "Key",
+    "id": "crawsome-673e8c1065",
+    "license": "Unlicense",
+    "question": "What force and strength cannot get through. I, with a gentle touch, can do. Many in the street would stand. Were I not a friend at hand.",
+    "source": "crawsome/riddles",
+    "source_url": "https://github.com/crawsome/riddles"
+   },
+   "trivia": {
+    "answer": "Terry",
+    "category": "Film",
+    "choices": [
+     "Terry",
+     "Tommy",
+     "Teddy",
+     "Toto"
+    ],
+    "difficulty": "medium",
+    "id": "otdb-2750aaf83f31",
+    "license": "CC BY-SA 4.0",
+    "question": "What is the name of the dog that played Toto in the 1939 film \"The Wizard of Oz\"?",
+    "source": "Open Trivia DB"
+   }
   }
  },
  "version": 1
