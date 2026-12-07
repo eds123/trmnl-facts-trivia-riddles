@@ -4120,6 +4120,38 @@
     "question": "What is the name of the dog that played Toto in the 1939 film \"The Wizard of Oz\"?",
     "source": "Open Trivia DB"
    }
+  },
+  "2027-01-21": {
+   "fact": {
+    "id": "fact-a76174332a11",
+    "kind": "simple",
+    "text": "A Million Earths Would Fit Inside the Sun.",
+    "title": "",
+    "url": "https://huggingface.co/datasets/ProCreations/simple-facts"
+   },
+   "riddle": {
+    "answer": "Eye",
+    "id": "crawsome-9667c44a94",
+    "license": "Unlicense",
+    "question": "What is pronounced like one letter, written with three letters. And belongs to all animals?",
+    "source": "crawsome/riddles",
+    "source_url": "https://github.com/crawsome/riddles"
+   },
+   "trivia": {
+    "answer": "4",
+    "category": "Geography",
+    "choices": [
+     "4",
+     "5",
+     "2",
+     "0"
+    ],
+    "difficulty": "easy",
+    "id": "otdb-e2b1b772b196",
+    "license": "CC BY-SA 4.0",
+    "question": "How many stars are featured on New Zealand's flag?",
+    "source": "Open Trivia DB"
+   }
   }
  },
  "version": 1
