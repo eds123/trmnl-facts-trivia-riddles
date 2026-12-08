@@ -4152,6 +4152,33 @@
     "question": "How many stars are featured on New Zealand's flag?",
     "source": "Open Trivia DB"
    }
+  },
+  "2027-01-22": {
+   "fact": {
+    "id": "myth-67a658188182",
+    "kind": "misconception",
+    "text": "Xmas did not originate as a secular plan to \"take Christ out of Christmas\".",
+    "title": "List of common misconceptions about arts and culture",
+    "url": "https://en.wikipedia.org/wiki/List_of_common_misconceptions_about_arts_and_culture"
+   },
+   "riddle": {
+    "answer": "Shadow",
+    "id": "crawsome-1c2aef9fbc",
+    "license": "Unlicense",
+    "question": "Each morning I appear to lie at your feet, all day I follow no matter how fast you run. Yet I nearly perish in the midday sun.",
+    "source": "crawsome/riddles",
+    "source_url": "https://github.com/crawsome/riddles"
+   },
+   "trivia": {
+    "answer": "False",
+    "category": "General knowledge",
+    "choices": [],
+    "difficulty": "easy",
+    "id": "otdb-64b739c8b2c2",
+    "license": "CC BY-SA 4.0",
+    "question": "True or false: Water is naturally coloured blue.",
+    "source": "Open Trivia DB"
+   }
   }
  },
  "version": 1
