@@ -4179,6 +4179,41 @@
     "question": "True or false: Water is naturally coloured blue.",
     "source": "Open Trivia DB"
    }
+  },
+  "2027-01-23": {
+   "fact": {
+    "id": "wiki-f944e3c4f700",
+    "kind": "on_this_day",
+    "license": "CC BY-SA 4.0",
+    "source": "Wikipedia",
+    "text": "In 1957, American inventor Fred Morrison sold the rights to his \"flying disc\" to the Wham-O toy company, who later renamed it the \"Frisbee\".",
+    "title": "Walter Frederick Morrison",
+    "url": "https://en.wikipedia.org/wiki/Walter_Frederick_Morrison",
+    "year": 1957
+   },
+   "riddle": {
+    "answer": "Bottle",
+    "id": "crawsome-3866d1cfa9",
+    "license": "Unlicense",
+    "question": "I have a neck but no head. I have a body but no arm. I have a bottom but no leg.",
+    "source": "crawsome/riddles",
+    "source_url": "https://github.com/crawsome/riddles"
+   },
+   "trivia": {
+    "answer": "5",
+    "category": "Music",
+    "choices": [
+     "5",
+     "3",
+     "6",
+     "2"
+    ],
+    "difficulty": "easy",
+    "id": "otdb-d3ba4825038b",
+    "license": "CC BY-SA 4.0",
+    "question": "How many albums did King Gizzard & the Lizard Wizard release in 2017?",
+    "source": "Open Trivia DB"
+   }
   }
  },
  "version": 1
