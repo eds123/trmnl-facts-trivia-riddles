@@ -4214,6 +4214,33 @@
     "question": "How many albums did King Gizzard & the Lizard Wizard release in 2017?",
     "source": "Open Trivia DB"
    }
+  },
+  "2027-01-24": {
+   "fact": {
+    "id": "fact-6c50e617fd25",
+    "kind": "simple",
+    "text": "Bone remodeling takes about 10 years to complete.",
+    "title": "",
+    "url": "https://huggingface.co/datasets/ProCreations/simple-facts"
+   },
+   "riddle": {
+    "answer": "Grapes",
+    "id": "crawsome-8ee15bfc19",
+    "license": "Unlicense",
+    "question": "The sun bakes them, the hand breaks them, the foot treads on them, and the mouth tastes them.",
+    "source": "crawsome/riddles",
+    "source_url": "https://github.com/crawsome/riddles"
+   },
+   "trivia": {
+    "answer": "False",
+    "category": "General knowledge",
+    "choices": [],
+    "difficulty": "easy",
+    "id": "otdb-75e760b75f7c",
+    "license": "CC BY-SA 4.0",
+    "question": "True or false: Dihydrogen Monoxide is a dangerous chemical.",
+    "source": "Open Trivia DB"
+   }
   }
  },
  "version": 1
