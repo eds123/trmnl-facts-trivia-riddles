@@ -4241,6 +4241,33 @@
     "question": "True or false: Dihydrogen Monoxide is a dangerous chemical.",
     "source": "Open Trivia DB"
    }
+  },
+  "2027-01-25": {
+   "fact": {
+    "id": "fact-2c32dd14b7d2",
+    "kind": "simple",
+    "text": "Chickens can live for weeks without their heads.",
+    "title": "",
+    "url": "https://huggingface.co/datasets/ProCreations/simple-facts"
+   },
+   "riddle": {
+    "answer": "Button",
+    "id": "crawsome-d1e92d0f4d",
+    "license": "Unlicense",
+    "question": "Flat as a leaf, round as a ring. Has two eyes, can't see a thing.",
+    "source": "crawsome/riddles",
+    "source_url": "https://github.com/crawsome/riddles"
+   },
+   "trivia": {
+    "answer": "True",
+    "category": "History",
+    "choices": [],
+    "difficulty": "hard",
+    "id": "otdb-f08105c024d8",
+    "license": "CC BY-SA 4.0",
+    "question": "True or false: During the Winter War, the amount of Soviet Union soliders that died or went missing was five times more than Finland's.",
+    "source": "Open Trivia DB"
+   }
   }
  },
  "version": 1
