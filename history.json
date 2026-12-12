@@ -4268,6 +4268,38 @@
     "question": "True or false: During the Winter War, the amount of Soviet Union soliders that died or went missing was five times more than Finland's.",
     "source": "Open Trivia DB"
    }
+  },
+  "2027-01-26": {
+   "fact": {
+    "id": "fact-c8c53234745e",
+    "kind": "simple",
+    "text": "A day on Mercury is longer than its year.",
+    "title": "",
+    "url": "https://huggingface.co/datasets/ProCreations/simple-facts"
+   },
+   "riddle": {
+    "answer": "Net",
+    "id": "crawsome-07b164603f",
+    "license": "Unlicense",
+    "question": "Hold the tail, while I fish for you.",
+    "source": "crawsome/riddles",
+    "source_url": "https://github.com/crawsome/riddles"
+   },
+   "trivia": {
+    "answer": "Southeast",
+    "category": "General knowledge",
+    "choices": [
+     "Southeast",
+     "Southwest",
+     "Northwest",
+     "Northeast"
+    ],
+    "difficulty": "medium",
+    "id": "otdb-a3c1d6f9c3f8",
+    "license": "CC BY-SA 4.0",
+    "question": "What direction does the Statue of Liberty face?",
+    "source": "Open Trivia DB"
+   }
   }
  },
  "version": 1
