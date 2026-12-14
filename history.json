@@ -4300,6 +4300,70 @@
     "question": "What direction does the Statue of Liberty face?",
     "source": "Open Trivia DB"
    }
+  },
+  "2027-01-27": {
+   "fact": {
+    "id": "fact-2b491a44a8ce",
+    "kind": "simple",
+    "text": "The elephant orchid looks like an elephant's head.",
+    "title": "",
+    "url": "https://huggingface.co/datasets/ProCreations/simple-facts"
+   },
+   "riddle": {
+    "answer": "Thistle",
+    "id": "crawsome-a907d4db06",
+    "license": "Unlicense",
+    "question": "He stands beside the road. In a purple cap at tattered green cloak. Those who touch him, curse him.",
+    "source": "crawsome/riddles",
+    "source_url": "https://github.com/crawsome/riddles"
+   },
+   "trivia": {
+    "answer": "Borg",
+    "category": "Television",
+    "choices": [
+     "Borg",
+     "Vulcan",
+     "Betazoid",
+     "Klingon"
+    ],
+    "difficulty": "easy",
+    "id": "otdb-8ab538b0e8c1",
+    "license": "CC BY-SA 4.0",
+    "question": "Which Star Trek race advances itself through assimilation?",
+    "source": "Open Trivia DB"
+   }
+  },
+  "2027-01-28": {
+   "fact": {
+    "id": "fact-8c037168cd4d",
+    "kind": "simple",
+    "text": "Your foot is the same length as the distance from your wrist to your elbow.",
+    "title": "",
+    "url": "https://huggingface.co/datasets/ProCreations/simple-facts"
+   },
+   "riddle": {
+    "answer": "Bee",
+    "id": "crawsome-5f04e19190",
+    "license": "Unlicense",
+    "question": "A warrior amongst the flowers, he bears a thrusting sword. He uses it whenever he must, to defend his golden hoard.",
+    "source": "crawsome/riddles",
+    "source_url": "https://github.com/crawsome/riddles"
+   },
+   "trivia": {
+    "answer": "2003",
+    "category": "Vehicles",
+    "choices": [
+     "2003",
+     "2008",
+     "2005",
+     "2007"
+    ],
+    "difficulty": "medium",
+    "id": "otdb-58e5aece7766",
+    "license": "CC BY-SA 4.0",
+    "question": "When was Tesla founded?",
+    "source": "Open Trivia DB"
+   }
   }
  },
  "version": 1
