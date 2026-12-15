@@ -4364,6 +4364,41 @@
     "question": "When was Tesla founded?",
     "source": "Open Trivia DB"
    }
+  },
+  "2027-01-29": {
+   "fact": {
+    "id": "wiki-1039d0ac6dd8",
+    "kind": "on_this_day",
+    "license": "CC BY-SA 4.0",
+    "source": "Wikipedia",
+    "text": "In 1907, Charles Curtis of Kansas, a citizen of the Kaw Nation, became the first Native American U.S. Senator.",
+    "title": "Charles Curtis",
+    "url": "https://en.wikipedia.org/wiki/Charles_Curtis",
+    "year": 1907
+   },
+   "riddle": {
+    "answer": "Elephant",
+    "id": "crawsome-376eab342e",
+    "license": "Unlicense",
+    "question": "Face with a tree, skin like the sea. A great beast I am. Yet vermin frightens me.",
+    "source": "crawsome/riddles",
+    "source_url": "https://github.com/crawsome/riddles"
+   },
+   "trivia": {
+    "answer": "The Battle of Antietam",
+    "category": "History",
+    "choices": [
+     "The Battle of Antietam",
+     "The Siege of Vicksburg",
+     "The Battle of Gettysburg",
+     "The Battles of Chancellorsville"
+    ],
+    "difficulty": "medium",
+    "id": "otdb-6f1768867395",
+    "license": "CC BY-SA 4.0",
+    "question": "What was the bloodiest single-day battle during the American Civil War?",
+    "source": "Open Trivia DB"
+   }
   }
  },
  "version": 1
