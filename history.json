@@ -4399,6 +4399,38 @@
     "question": "What was the bloodiest single-day battle during the American Civil War?",
     "source": "Open Trivia DB"
    }
+  },
+  "2027-01-30": {
+   "fact": {
+    "id": "myth-273c53e2b8d4",
+    "kind": "misconception",
+    "text": "Ancient Greek and Roman sculptures were originally painted in colors; they appear white today only because the original pigments have deteriorated.",
+    "title": "List of common misconceptions about arts and culture",
+    "url": "https://en.wikipedia.org/wiki/List_of_common_misconceptions_about_arts_and_culture"
+   },
+   "riddle": {
+    "answer": "Piano",
+    "id": "crawsome-c2bae154b0",
+    "license": "Unlicense",
+    "question": "I am a box that holds keys without locks, yet they can unlock your soul.",
+    "source": "crawsome/riddles",
+    "source_url": "https://github.com/crawsome/riddles"
+   },
+   "trivia": {
+    "answer": "-40",
+    "category": "Mathematics",
+    "choices": [
+     "-40",
+     "+40",
+     "0",
+     "+100"
+    ],
+    "difficulty": "medium",
+    "id": "otdb-d73cda13c9ab",
+    "license": "CC BY-SA 4.0",
+    "question": "At what temperature does temp in °C equal temp in °F?",
+    "source": "Open Trivia DB"
+   }
   }
  },
  "version": 1
