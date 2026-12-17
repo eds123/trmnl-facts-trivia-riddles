@@ -4431,6 +4431,38 @@
     "question": "At what temperature does temp in °C equal temp in °F?",
     "source": "Open Trivia DB"
    }
+  },
+  "2027-01-31": {
+   "fact": {
+    "id": "fact-62d520b0c842",
+    "kind": "simple",
+    "text": "Stress fractures are small cracks from repetitive force.",
+    "title": "",
+    "url": "https://huggingface.co/datasets/ProCreations/simple-facts"
+   },
+   "riddle": {
+    "answer": "Moon",
+    "id": "crawsome-9c18f8280b",
+    "license": "Unlicense",
+    "question": "It comes only before, it comes only after. Rises only in darkness, but rises only in light. It is always the same, but is yet always different.",
+    "source": "crawsome/riddles",
+    "source_url": "https://github.com/crawsome/riddles"
+   },
+   "trivia": {
+    "answer": "Blanche",
+    "category": "Video games",
+    "choices": [
+     "Blanche",
+     "Candela",
+     "Spark",
+     "Willow"
+    ],
+    "difficulty": "easy",
+    "id": "otdb-6441f3011250",
+    "license": "CC BY-SA 4.0",
+    "question": "Who is the leader of Team Mystic in Pokémon Go?",
+    "source": "Open Trivia DB"
+   }
   }
  },
  "version": 1
