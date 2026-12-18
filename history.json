@@ -4463,6 +4463,38 @@
     "question": "Who is the leader of Team Mystic in Pokémon Go?",
     "source": "Open Trivia DB"
    }
+  },
+  "2027-02-01": {
+   "fact": {
+    "id": "fact-1aa5f7afc354",
+    "kind": "simple",
+    "text": "Mosquitoes are attracted to people who have recently eaten bananas.",
+    "title": "",
+    "url": "https://huggingface.co/datasets/ProCreations/simple-facts"
+   },
+   "riddle": {
+    "answer": "Snake",
+    "id": "crawsome-6323e96318",
+    "license": "Unlicense",
+    "question": "I can sizzle like bacon, I am made with an egg. I have plenty of backbone, but lack a good leg. I peel layers like onions, but still remain whole. I can be long, like a flagpole, yet fit in a hole.",
+    "source": "crawsome/riddles",
+    "source_url": "https://github.com/crawsome/riddles"
+   },
+   "trivia": {
+    "answer": "Apple",
+    "category": "Computers",
+    "choices": [
+     "Apple",
+     "IBM",
+     "Microsoft",
+     "Google"
+    ],
+    "difficulty": "hard",
+    "id": "otdb-697512a0136d",
+    "license": "CC BY-SA 4.0",
+    "question": "What was the first company to use the term \"Golden Master\"?",
+    "source": "Open Trivia DB"
+   }
   }
  },
  "version": 1
